@@ -1,0 +1,12 @@
+<!doctype html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head><title>Profile</title></head>
+<body style="font-family:Arial;margin:40px">
+  <h1>Logged-in User</h1>
+  <p><strong>Name:</strong> <span th:text="${name}"></span></p>
+  <p><strong>Email:</strong> <span th:text="${email}"></span></p>
+  <h2>Claims</h2>
+  <pre th:text="${claims}"></pre>
+  <form method="post" action="/logout"><button>Logout</button></form>
+</body>
+</html>

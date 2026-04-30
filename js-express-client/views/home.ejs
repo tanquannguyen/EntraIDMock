@@ -1,0 +1,15 @@
+<!doctype html>
+<html>
+<head><title>JavaScript Entra Login</title></head>
+<body style="font-family:Arial;margin:40px">
+  <h1>JavaScript Express + Entra ID Login</h1>
+  <% if (user) { %>
+    <p>You are logged in as <strong><%= user.name %></strong>.</p>
+    <a href="/profile">View profile</a>
+    <form method="post" action="/logout" style="margin-top:16px"><button>Logout</button></form>
+  <% } else { %>
+    <p>This app logs in using the local mock Entra ID server.</p>
+    <a href="/login"><button>Login with Mock Entra ID</button></a>
+  <% } %>
+</body>
+</html>

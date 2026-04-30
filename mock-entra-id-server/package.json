@@ -1,0 +1,17 @@
+{
+  "name": "mock-entra-id-server",
+  "version": "1.0.0",
+  "description": "Local mock Microsoft Entra ID / OIDC provider for development",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "dependencies": {
+    "body-parser": "^1.20.3",
+    "cors": "^2.8.5",
+    "express": "^4.19.2",
+    "jose": "^5.9.6",
+    "uuid": "^10.0.0"
+  }
+}

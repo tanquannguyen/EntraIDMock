@@ -1,0 +1,21 @@
+server:
+  port: 8080
+
+spring:
+  security:
+    oauth2:
+      client:
+        registration:
+          azure:
+            provider: azure
+            client-id: ${OIDC_CLIENT_ID:mock-java-client-id}
+            client-secret: ${OIDC_CLIENT_SECRET:mock-java-client-secret}
+            authorization-grant-type: authorization_code
+            redirect-uri: "{baseUrl}/login/oauth2/code/{registrationId}"
+            scope:
+              - openid
+              - profile
+              - email
+        provider:
+          azure:
+            issuer-uri: ${OIDC_ISSUER:http://localhost:8081/mock-tenant/v2.0}
